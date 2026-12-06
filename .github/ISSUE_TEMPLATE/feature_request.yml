@@ -7,7 +7,7 @@ body:
     id: problem
     attributes:
       label: Problem
-      descrtiption: What problem should this feature solve?
+      description: What problem should this feature solve?
     validations: 
       required: true
 
