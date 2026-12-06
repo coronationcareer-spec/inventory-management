@@ -1,0 +1,27 @@
+name: Bug Report
+description: Report an issue with the inventory system
+title: "[BUG] "
+labels: ["bug"]
+body: 
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: Explain the problem.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Explain how to reproduce the issue.
+    validations: 
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behaviour
+    validations:
+      required: true
